@@ -14,6 +14,14 @@ git submodule update --init --recursive
 
 Пути к файлам и команды в плане указаны относительно папки `inferzero/`.
 
+## Сборка
+
+```powershell
+.\build.ps1
+```
+
+Скрипт сначала обновляет сабмодуль до свежего `main` (`git submodule update --remote`), затем собирает inferzero.
+
 ---
 
 # План изучения инференса LLM на примере inferzero
