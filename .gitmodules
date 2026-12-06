@@ -1,0 +1,3 @@
+[submodule "inferzero"]
+	path = inferzero
+	url = https://github.com/rizagp/inferzero.git
