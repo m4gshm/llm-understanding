@@ -12,6 +12,8 @@ git clone --recurse-submodules https://github.com/m4gshm/llm-understanding.git
 git submodule update --init --recursive
 ```
 
+Пути к файлам и команды в плане указаны относительно папки `inferzero/`.
+
 ---
 
 # План изучения инференса LLM на примере inferzero
